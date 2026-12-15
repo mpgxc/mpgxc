@@ -50,8 +50,9 @@ export function aggregateDay(heartbeats: Heartbeat[], machineIds: Set<string>): 
   const sessions = new Set<string>();
 
   mine.forEach((h, i) => {
-    day.aiLines += h.ai_line_changes ?? 0;
-    day.humanLines += h.human_line_changes ?? 0;
+    // Net change per heartbeat can be negative (deletions); count lines touched instead.
+    day.aiLines += Math.abs(h.ai_line_changes ?? 0);
+    day.humanLines += Math.abs(h.human_line_changes ?? 0);
     day.inputTokens += h.ai_input_tokens ?? 0;
     day.outputTokens += h.ai_output_tokens ?? 0;
     if (h.ai_session) {

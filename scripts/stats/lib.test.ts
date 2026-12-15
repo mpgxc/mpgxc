@@ -10,7 +10,7 @@ test("counts every id of this machine, skips others, drops gaps over 15 min", ()
       { time: 300, language: "Go", project: "other", machine_name_id: "laptop", ai_line_changes: 99 },
       { time: 900, language: "Rust", project: "kvm", category: "coding", machine_name_id: "pc-2", ai_session: "s1" },
       // 20 min after the previous one: a break, adds no time.
-      { time: 2100, language: "Rust", project: "kvm", machine_name_id: "pc" },
+      { time: 2100, language: "Rust", project: "kvm", machine_name_id: "pc", human_line_changes: -4 },
     ],
     new Set(["pc", "pc-2"]),
   );
@@ -18,7 +18,7 @@ test("counts every id of this machine, skips others, drops gaps over 15 min", ()
   assert.equal(day.aiSeconds, 300);
   assert.deepEqual(day.languages, { TypeScript: 900 });
   assert.equal(day.aiLines, 10);
-  assert.equal(day.humanLines, 3);
+  assert.equal(day.humanLines, 7);
   assert.equal(day.inputTokens, 100);
   assert.equal(day.aiSessions, 1);
 });
