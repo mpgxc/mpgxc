@@ -1,28 +1,40 @@
+<p align="center"><img src="stats/card.svg" alt="Telemetria de código deste PC no WakaTime" width="100%"></p>
 
-<samp>
-  
-#### 💻 Backend Software Engineer
+<table><tr>
+<td width="50%" valign="top">
 
-As a dedicated Backend Software Engineer with a strong foundation in Node.js, my primary focus is on developing robust backend solutions using Node.js and TypeScript.
+```console
+$ cat roadmap.txt
+→ backend architect
 
-I am passionate about exploring and advancing my expertise in serverless architectures, particularly within the AWS Cloud environment and leveraging the serverless framework. Continuously seeking to improve my skills and knowledge, I am committed to delivering high-quality, scalable, and efficient backend systems.
-
----
-
-<!--START_SECTION:waka-->
-
-```txt
-From: 07 December 2026 - To: 14 December 2026
-
-TypeScript                 18 hrs 17 mins        ████████▒░░░░░░░░░░░░░░░░   33.73 %
-Markdown                   12 hrs 3 mins         █████▓░░░░░░░░░░░░░░░░░░░   22.21 %
-Other                      8 hrs 50 mins         ████░░░░░░░░░░░░░░░░░░░░░   16.31 %
-YAML                       2 hrs 49 mins         █▒░░░░░░░░░░░░░░░░░░░░░░░   05.21 %
-Python                     2 hrs 20 mins         █░░░░░░░░░░░░░░░░░░░░░░░░   04.33 %
+• Node.js + TypeScript (NestJS)
+• Serverless AWS, event-driven
+• Idempotência, outbox, DLQ
+• System design e DDD
 ```
 
-<!--END_SECTION:waka-->
-  
-</samp>
+</td>
+<td width="50%" valign="top">
 
-[![Linkedin](https://img.shields.io/badge/-Mateus%20Garcia-c080ff?style=flat-square&logo=Linkedin&logoColor=white&link=https://www.linkedin.com/in/mpgxc)](https://www.linkedin.com/in/mateusogarcia) 
+```console
+$ cat principles.txt
+
+• O dado vale mais que o código
+• Toda chamada de rede falha
+• Custo é requisito
+• Medir antes de otimizar
+```
+
+</td>
+</tr></table>
+
+```console
+$ git log --oneline career
+a1f9e02 (HEAD) próximo: backend architect
+7c3d1b4 2026  IA no fluxo de trabalho
+4e8a0f1 2023  serverless na AWS
+19b2c7d 2020  backend com Node.js
+0000001 2015  primeiro commit
+```
+
+[![LinkedIn](https://img.shields.io/badge/-Mateus%20Garcia-c080ff?style=flat-square&logo=Linkedin&logoColor=white)](https://www.linkedin.com/in/mateusogarcia)
