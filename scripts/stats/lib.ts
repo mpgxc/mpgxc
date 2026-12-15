@@ -15,7 +15,6 @@ export type Day = {
   seconds: number;
   aiSeconds: number;
   languages: Record<string, number>;
-  categories: Record<string, number>;
   projects: Record<string, number>;
   aiLines: number;
   humanLines: number;
@@ -41,7 +40,6 @@ export function aggregateDay(heartbeats: Heartbeat[], machineIds: Set<string>): 
     seconds: 0,
     aiSeconds: 0,
     languages: {},
-    categories: {},
     projects: {},
     aiLines: 0,
     humanLines: 0,
@@ -70,11 +68,10 @@ export function aggregateDay(heartbeats: Heartbeat[], machineIds: Set<string>): 
       return;
     }
     day.seconds += gap;
-    if (h.category === "ai coding") {
+    if (h.category?.toLowerCase() === "ai coding") {
       day.aiSeconds += gap;
     }
     add(day.languages, h.language || "Other", gap);
-    add(day.categories, h.category || "unknown", gap);
     add(day.projects, h.project || "Unknown", gap);
   });
 
