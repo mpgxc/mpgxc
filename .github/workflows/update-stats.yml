@@ -27,7 +27,7 @@ jobs:
         with:
           node-version: "24"
 
-      - run: node --test scripts/stats/
+      - run: node --test scripts/stats/lib.test.ts
 
       - run: node scripts/stats/main.ts
         env:
