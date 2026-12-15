@@ -33,8 +33,9 @@ const add = (map: Record<string, number>, key: string, value: number) => {
   map[key] = (map[key] ?? 0) + value;
 };
 
-export function aggregateDay(heartbeats: Heartbeat[], machineId: string): Day {
-  const mine = heartbeats.filter((h) => h.machine_name_id === machineId).sort((a, b) => a.time - b.time);
+// WakaTime keeps one machine id per (hostname, ip/plugin) pair, so one PC has several ids.
+export function aggregateDay(heartbeats: Heartbeat[], machineIds: Set<string>): Day {
+  const mine = heartbeats.filter((h) => machineIds.has(h.machine_name_id ?? "")).sort((a, b) => a.time - b.time);
   const day: Day = {
     seconds: 0,
     aiSeconds: 0,

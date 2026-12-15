@@ -36,11 +36,10 @@ const shift = (date: string, days: number) => {
 };
 
 const machines = await get<{ data: { id: string; name?: string; value?: string }[] }>("/users/current/machine_names");
-const machine = machines?.data.find((m) => m.name === MACHINE || m.value === MACHINE);
-if (!machine) {
+const machineIds = new Set(machines?.data.filter((m) => m.name === MACHINE || m.value === MACHINE).map((m) => m.id));
+if (!machineIds.size) {
   throw new Error(`Machine ${MACHINE} not found in /users/current/machine_names`);
 }
-console.log(`machines: ${machines!.data.map((m) => `${m.name ?? m.value}=${m.id}`).join(", ")}`);
 
 const store: Store = existsSync(DATA) ? JSON.parse(readFileSync(DATA, "utf8")) : { machine: MACHINE, days: {} };
 const today = isoDate(new Date());
@@ -53,12 +52,11 @@ for (; date <= today; date = shift(date, 1)) {
     console.warn(`${date}: outside plan history, skipped`);
     continue;
   }
-  const day = aggregateDay(res.data, machine.id);
+  const day = aggregateDay(res.data, machineIds);
   if (day.seconds || day.aiLines || day.humanLines) {
     store.days[date] = day;
   }
-  const mine = res.data.filter((h) => h.machine_name_id === machine.id).length;
-  console.log(`${date}: ${Math.round(day.seconds / 60)} min · ${mine}/${res.data.length} heartbeats`);
+  console.log(`${date}: ${Math.round(day.seconds / 60)} min · ${res.data.length} heartbeats (all machines)`);
 }
 store.fetchedThrough = today;
 
