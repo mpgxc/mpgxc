@@ -1,0 +1,32 @@
+{
+  "machine": "mpgxc-2.local",
+  "days": {
+    "2026-12-14": {
+      "seconds": 7243.875999689102,
+      "aiSeconds": 0,
+      "languages": {
+        "Markdown": 1351.460000038147,
+        "TypeScript": 1261.4689996242523,
+        "YAML": 331.2079999446869,
+        "JSON": 15.992999792098999,
+        "Other": 4259.315000295639,
+        "Git Config": 7.571000099182129,
+        "Python": 16.859999895095825
+      },
+      "projects": {
+        "MS-BUNI-ADDRESS": 1023.7190001010895,
+        "mscard": 806.2089998722076,
+        "ms-billet": 2318.983999490738,
+        "backend": 11.97000002861023,
+        "mpgxc": 805.2000000476837,
+        "scratchpad": 2277.794000148773
+      },
+      "aiLines": 645,
+      "humanLines": 0,
+      "inputTokens": 1773646,
+      "outputTokens": 138469,
+      "aiSessions": 20
+    }
+  },
+  "fetchedThrough": "2026-12-14"
+}
