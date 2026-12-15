@@ -40,6 +40,7 @@ const machine = machines?.data.find((m) => m.name === MACHINE || m.value === MAC
 if (!machine) {
   throw new Error(`Machine ${MACHINE} not found in /users/current/machine_names`);
 }
+console.log(`machines: ${machines!.data.map((m) => `${m.name ?? m.value}=${m.id}`).join(", ")}`);
 
 const store: Store = existsSync(DATA) ? JSON.parse(readFileSync(DATA, "utf8")) : { machine: MACHINE, days: {} };
 const today = isoDate(new Date());
@@ -56,7 +57,8 @@ for (; date <= today; date = shift(date, 1)) {
   if (day.seconds || day.aiLines || day.humanLines) {
     store.days[date] = day;
   }
-  console.log(`${date}: ${Math.round(day.seconds / 60)} min`);
+  const mine = res.data.filter((h) => h.machine_name_id === machine.id).length;
+  console.log(`${date}: ${Math.round(day.seconds / 60)} min · ${mine}/${res.data.length} heartbeats`);
 }
 store.fetchedThrough = today;
 
