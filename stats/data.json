@@ -555,19 +555,19 @@
       "aiSessions": 119
     },
     "2026-12-16": {
-      "seconds": 39612.78099966049,
-      "aiSeconds": 30592.426999807358,
+      "seconds": 43474.572999715805,
+      "aiSeconds": 34381.867000103,
       "languages": {
-        "Other": 3549.0470004081726,
-        "Markdown": 7101.055999994278,
-        "TypeScript": 22671.305999040604,
+        "Other": 3323.1270005702972,
+        "Markdown": 8304.188000202179,
+        "TypeScript": 24625.879998922348,
         "SQL": 76.36900019645691,
-        "JSON": 1595.8359999656677,
+        "JSON": 2047.6460001468658,
         "JavaScript": 178.72899985313416,
         "Text": 1377.702999830246,
-        "YAML": 1183.2459998130798,
-        "Docker": 212.21000027656555,
-        "Bash": 1665.9280002117157,
+        "YAML": 1243.6369998455048,
+        "Docker": 463.3670001029968,
+        "Bash": 1832.5759999752045,
         "TSConfig": 1.3510000705718994
       },
       "projects": {
@@ -582,18 +582,41 @@
         "backend": 132.5319995880127,
         "plans": 69.92499995231628,
         "superpowers": 32.78699994087219,
-        "buni.ms.recharges": 29878.967999458313,
-        "scratchpad": 2072.5480003356934,
+        "buni.ms.recharges": 31594.86699938774,
+        "scratchpad": 2143.493000268936,
         "buni.ms.loans": 87.14999961853027,
         "merge": 27.98799991607666,
-        "remote": 1634.1259996891022
+        "remote": 1634.1259996891022,
+        "mscard": 2074.948000192642
       },
-      "aiLines": 5888,
+      "aiLines": 7461,
       "humanLines": 89,
-      "inputTokens": 6311515,
-      "outputTokens": 1249964,
-      "aiSessions": 16
+      "inputTokens": 6775332,
+      "outputTokens": 1398243,
+      "aiSessions": 17
+    },
+    "2026-12-17": {
+      "seconds": 2305.125,
+      "aiSeconds": 2305.125,
+      "languages": {
+        "Markdown": 672.324000120163,
+        "TypeScript": 728.6039998531342,
+        "Other": 752.4960000514984,
+        "JSON": 1.7360000610351562,
+        "Python": 149.9649999141693
+      },
+      "projects": {
+        "mscard": 1355.9210000038147,
+        "buni.ms.recharges": 357.75999999046326,
+        "msautbank": 304.095999956131,
+        "diag": 287.34800004959106
+      },
+      "aiLines": 824,
+      "humanLines": 0,
+      "inputTokens": 1016389,
+      "outputTokens": 181960,
+      "aiSessions": 4
     }
   },
-  "fetchedThrough": "2026-12-16"
+  "fetchedThrough": "2026-12-17"
 }
