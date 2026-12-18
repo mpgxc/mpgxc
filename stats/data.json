@@ -659,23 +659,33 @@
       "aiSessions": 77
     },
     "2026-12-18": {
-      "seconds": 573.3369998931885,
-      "aiSeconds": 573.3369998931885,
+      "seconds": 6904.953999996185,
+      "aiSeconds": 6581.7300000190735,
       "languages": {
-        "Markdown": 207.17399978637695,
-        "TypeScript": 236.16400003433228,
-        "JavaScript": 73.57599997520447,
-        "Other": 56.42300009727478
+        "Markdown": 473.09699988365173,
+        "TypeScript": 5033.276000022888,
+        "JavaScript": 70.09099984169006,
+        "Other": 340.0019998550415,
+        "YAML": 422.7520000934601,
+        "JSON": 383.4690001010895,
+        "Text": 61.78999996185303,
+        "Git Config": 36.562999963760376,
+        "HTML": 83.91400027275085
       },
       "projects": {
-        "mscard": 516.9139997959137,
-        "doc": 56.42300009727478
+        "mscard": 632.7209997177124,
+        "ms-billet": 5859.324000835419,
+        "doc": 56.42300009727478,
+        "dumps": 40.709999561309814,
+        "backend": 192.1989996433258,
+        "emails": 94.3120002746582,
+        "split": 29.264999866485596
       },
-      "aiLines": 175,
-      "humanLines": 0,
-      "inputTokens": 582958,
-      "outputTokens": 51128,
-      "aiSessions": 2
+      "aiLines": 1299,
+      "humanLines": 11,
+      "inputTokens": 5309740,
+      "outputTokens": 291881,
+      "aiSessions": 44
     }
   },
   "fetchedThrough": "2026-12-18"
