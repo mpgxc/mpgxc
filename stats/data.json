@@ -707,20 +707,34 @@
       "aiSessions": 199
     },
     "2026-12-19": {
-      "seconds": 752.5529999732971,
-      "aiSeconds": 752.5529999732971,
+      "seconds": 8857.695000171661,
+      "aiSeconds": 8857.695000171661,
       "languages": {
-        "Other": 752.5529999732971
+        "Other": 1207.4820005893707,
+        "TypeScript": 1431.587000131607,
+        "Python": 418.64800000190735,
+        "Markdown": 1838.1409997940063,
+        "HTML": 1574.4670000076294,
+        "Text": 316.3030002117157,
+        "JSON": 85.8659999370575,
+        "CSS": 56.33500003814697,
+        "JavaScript": 79.15299987792969,
+        "Bash": 1849.7129995822906
       },
       "projects": {
-        "ms-billet": 87.82400012016296,
-        "scratchpad": 664.7289998531342
+        "ms-billet": 6973.691999912262,
+        "scratchpad": 1166.5940001010895,
+        "probe": 40.6489999294281,
+        "project": 502.6859998703003,
+        "logo": 51.521000146865845,
+        "consolidated": 43.76899981498718,
+        "tmp": 78.78400039672852
       },
-      "aiLines": 0,
+      "aiLines": 3463,
       "humanLines": 0,
-      "inputTokens": 130396,
-      "outputTokens": 39047,
-      "aiSessions": 1
+      "inputTokens": 3245096,
+      "outputTokens": 537464,
+      "aiSessions": 28
     }
   },
   "fetchedThrough": "2026-12-19"
