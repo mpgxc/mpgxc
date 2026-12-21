@@ -796,23 +796,29 @@
       "aiSessions": 146
     },
     "2026-12-21": {
-      "seconds": 2137.9830000400543,
-      "aiSeconds": 2137.9830000400543,
+      "seconds": 7529.976000070572,
+      "aiSeconds": 7529.976000070572,
       "languages": {
-        "Markdown": 152.77900004386902,
-        "Other": 1851.0069999694824,
-        "TypeScript": 134.19700002670288
+        "Markdown": 1474.183000087738,
+        "Other": 3255.300999879837,
+        "TypeScript": 2791.549000263214,
+        "Diff": 8.942999839782715
       },
       "projects": {
         "dumps": 1233.3849999904633,
-        "ms-billet": 625.4460000991821,
-        "mscard": 279.15199995040894
+        "ms-billet": 2104.9219999313354,
+        "mscard": 3207.9090003967285,
+        "scratchpad": 52.901000022888184,
+        "e2e": 67.7579996585846,
+        "bench": 84.31599998474121,
+        "tmp": 289.48200011253357,
+        "gw": 489.3029999732971
       },
-      "aiLines": 269,
+      "aiLines": 1044,
       "humanLines": 0,
-      "inputTokens": 296874,
-      "outputTokens": 53928,
-      "aiSessions": 4
+      "inputTokens": 1451170,
+      "outputTokens": 270721,
+      "aiSessions": 7
     }
   },
   "fetchedThrough": "2026-12-21"
