@@ -939,39 +939,42 @@
       "aiSessions": 5
     },
     "2026-12-24": {
-      "seconds": 6342.605999946594,
-      "aiSeconds": 6200.229000091553,
+      "seconds": 6951.508999824524,
+      "aiSeconds": 6809.131999969482,
       "languages": {
-        "TypeScript": 2832.93199968338,
+        "TypeScript": 3141.1719994544983,
         "SQL": 0,
-        "JSON": 116.36800003051758,
+        "JSON": 211.07200002670288,
         "Text": 148.60900020599365,
         "Python": 65.22199988365173,
-        "Other": 1933.8040001392365,
-        "Markdown": 1063.1570000648499,
-        "HTML": 182.51399993896484,
-        "TSConfig": 0
+        "Other": 1944.9310002326965,
+        "Markdown": 1156.2460000514984,
+        "HTML": 218.260999917984,
+        "TSConfig": 0,
+        "Bash": 4.2829999923706055,
+        "YAML": 61.71300005912781
       },
       "projects": {
         "buni.ms.recharges": 2089.734999895096,
         "chaos": 542.186999797821,
         "mpgxc": 55.795000076293945,
         "mscard": 1934.3650002479553,
-        "scratchpad": 365.2579998970032,
+        "scratchpad": 429.83300018310547,
         "conciliacao-clearing-2026-12-17_a_23": 41.448999881744385,
-        "buni.ms.coregateway": 1087.6400001049042,
+        "buni.ms.coregateway": 1556.1319999694824,
         "celcoin-lab": 5.647000074386597,
         "backend": 185.30200004577637,
-        "openapi": 15.691999912261963,
+        "openapi": 49.70699977874756,
         "projects": 13.122999906539917,
         "Users-mpgxc-Developer-POCS-vibe-clearing": 5.55400013923645,
-        "vibe-clearing": 0.8589999675750732
+        "vibe-clearing": 4.555999994277954,
+        "clean": 38.12399983406067
       },
-      "aiLines": 2274,
+      "aiLines": 4841,
       "humanLines": 0,
-      "inputTokens": 1487016,
-      "outputTokens": 269552,
-      "aiSessions": 6
+      "inputTokens": 1958187,
+      "outputTokens": 355437,
+      "aiSessions": 7
     }
   },
   "fetchedThrough": "2026-12-24"
