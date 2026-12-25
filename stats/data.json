@@ -975,6 +975,30 @@
       "inputTokens": 1958786,
       "outputTokens": 356833,
       "aiSessions": 7
+    },
+    "2026-12-25": {
+      "seconds": 2271.5530002117157,
+      "aiSeconds": 1759.9310002326965,
+      "languages": {
+        "Markdown": 91.23099994659424,
+        "TypeScript": 420.3910000324249,
+        "Text": 111.78500008583069,
+        "Other": 1648.1460001468658
+      },
+      "projects": {
+        "ms-billet": 1418.6070005893707,
+        "mpgxc": 5.884999990463257,
+        "scratchpad": 90.51299977302551,
+        "vendor": 52.289000034332275,
+        "cookie-src": 12.655999898910522,
+        "package": 6.740999937057495,
+        "alexa": 684.8619999885559
+      },
+      "aiLines": 0,
+      "humanLines": 0,
+      "inputTokens": 324264,
+      "outputTokens": 33529,
+      "aiSessions": 2
     }
   },
   "fetchedThrough": "2026-12-25"
