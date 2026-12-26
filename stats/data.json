@@ -996,10 +996,27 @@
       },
       "aiLines": 0,
       "humanLines": 0,
-      "inputTokens": 324264,
-      "outputTokens": 33529,
+      "inputTokens": 324927,
+      "outputTokens": 33803,
       "aiSessions": 2
+    },
+    "2026-12-26": {
+      "seconds": 753.3489999771118,
+      "aiSeconds": 753.3489999771118,
+      "languages": {
+        "Other": 753.3489999771118
+      },
+      "projects": {
+        "mpgxc": 39.128000020980835,
+        "sessions": 147.84899997711182,
+        "claude-sessions-widget": 566.3719999790192
+      },
+      "aiLines": 0,
+      "humanLines": 0,
+      "inputTokens": 57767,
+      "outputTokens": 26783,
+      "aiSessions": 3
     }
   },
-  "fetchedThrough": "2026-12-25"
+  "fetchedThrough": "2026-12-26"
 }
