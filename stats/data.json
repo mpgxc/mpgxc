@@ -1001,21 +1001,34 @@
       "aiSessions": 2
     },
     "2026-12-26": {
-      "seconds": 753.3489999771118,
-      "aiSeconds": 753.3489999771118,
+      "seconds": 5444.939999818802,
+      "aiSeconds": 5444.939999818802,
       "languages": {
-        "Other": 753.3489999771118
+        "Other": 1042.6379997730255,
+        "TypeScript": 1543.62700009346,
+        "Markdown": 1573.909999847412,
+        "JSON": 107.53600001335144,
+        "YAML": 874.3180000782013,
+        "Bash": 0,
+        "JavaScript": 109.33800005912781,
+        "Text": 193.57299995422363
       },
       "projects": {
         "mpgxc": 39.128000020980835,
         "sessions": 147.84899997711182,
-        "claude-sessions-widget": 566.3719999790192
+        "claude-sessions-widget": 566.3719999790192,
+        "ms-push-notifications": 4402.302000045776,
+        "mmd": 5.16100001335144,
+        "scratchpad": 24.15400004386902,
+        "package": 118.97899985313416,
+        "dist": 83.82299995422363,
+        "fb": 57.17199993133545
       },
-      "aiLines": 0,
+      "aiLines": 1055,
       "humanLines": 0,
-      "inputTokens": 57767,
-      "outputTokens": 26783,
-      "aiSessions": 3
+      "inputTokens": 1121815,
+      "outputTokens": 176661,
+      "aiSessions": 4
     }
   },
   "fetchedThrough": "2026-12-26"
