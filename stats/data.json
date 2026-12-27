@@ -1001,10 +1001,10 @@
       "aiSessions": 2
     },
     "2026-12-26": {
-      "seconds": 5444.939999818802,
-      "aiSeconds": 5444.939999818802,
+      "seconds": 5471.520999670029,
+      "aiSeconds": 5471.520999670029,
       "languages": {
-        "Other": 1042.6379997730255,
+        "Other": 1069.2189996242523,
         "TypeScript": 1543.62700009346,
         "Markdown": 1573.909999847412,
         "JSON": 107.53600001335144,
@@ -1017,7 +1017,7 @@
         "mpgxc": 39.128000020980835,
         "sessions": 147.84899997711182,
         "claude-sessions-widget": 566.3719999790192,
-        "ms-push-notifications": 4402.302000045776,
+        "ms-push-notifications": 4428.882999897003,
         "mmd": 5.16100001335144,
         "scratchpad": 24.15400004386902,
         "package": 118.97899985313416,
@@ -1026,10 +1026,29 @@
       },
       "aiLines": 1055,
       "humanLines": 0,
-      "inputTokens": 1121815,
-      "outputTokens": 176661,
+      "inputTokens": 1203958,
+      "outputTokens": 178589,
       "aiSessions": 4
+    },
+    "2026-12-27": {
+      "seconds": 2721.9930000305176,
+      "aiSeconds": 2721.9930000305176,
+      "languages": {
+        "TypeScript": 39.56599998474121,
+        "JSON": 699.7569999694824,
+        "Other": 1982.670000076294
+      },
+      "projects": {
+        "buni.ms.coregateway": 739.3229999542236,
+        "mpgxc": 805.864000082016,
+        "mscard": 1176.805999994278
+      },
+      "aiLines": 36,
+      "humanLines": 0,
+      "inputTokens": 290844,
+      "outputTokens": 26713,
+      "aiSessions": 2
     }
   },
-  "fetchedThrough": "2026-12-26"
+  "fetchedThrough": "2026-12-27"
 }
