@@ -1031,23 +1031,35 @@
       "aiSessions": 4
     },
     "2026-12-27": {
-      "seconds": 2721.9930000305176,
-      "aiSeconds": 2721.9930000305176,
+      "seconds": 5947.730999946594,
+      "aiSeconds": 5947.730999946594,
       "languages": {
-        "TypeScript": 39.56599998474121,
-        "JSON": 699.7569999694824,
-        "Other": 1982.670000076294
+        "TypeScript": 1452.5100002288818,
+        "JSON": 739.680999994278,
+        "Other": 2440.8309993743896,
+        "Markdown": 1223.2669999599457,
+        "HTML": 91.44200038909912,
+        "SQL": 0
       },
       "projects": {
-        "buni.ms.coregateway": 739.3229999542236,
+        "buni.ms.coregateway": 1969.0660002231598,
         "mpgxc": 805.864000082016,
-        "mscard": 1176.805999994278
+        "mscard": 1176.805999994278,
+        "scratchpad": 63.52300000190735,
+        "buni.ms.recharges": 1537.8340003490448,
+        "chaos": 321.5859999656677,
+        "ms-push-notifications": 16.73099970817566,
+        "clean": 41.47000002861023,
+        "dockerlayer.IrLz": 0.3789999485015869,
+        "clean-sdk": 8.839999914169312,
+        "wt": 0.5829999446868896,
+        "tasks": 5.048999786376953
       },
-      "aiLines": 36,
+      "aiLines": 410,
       "humanLines": 0,
-      "inputTokens": 290844,
-      "outputTokens": 26713,
-      "aiSessions": 2
+      "inputTokens": 1440645,
+      "outputTokens": 203424,
+      "aiSessions": 6
     }
   },
   "fetchedThrough": "2026-12-27"
