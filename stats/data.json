@@ -1102,27 +1102,34 @@
       "aiSessions": 8
     },
     "2026-12-29": {
-      "seconds": 1811.3070001602173,
-      "aiSeconds": 1811.3070001602173,
+      "seconds": 5894.809000015259,
+      "aiSeconds": 5830.6449999809265,
       "languages": {
-        "Other": 1228.2279999256134,
-        "Markdown": 437.20800018310547,
-        "TypeScript": 63.09299993515015,
-        "Python": 32.134000062942505,
-        "Image (svg)": 50.64400005340576
+        "Other": 2419.0689997673035,
+        "Markdown": 1588.1549997329712,
+        "TypeScript": 1749.2140002250671,
+        "Python": 87.72700023651123,
+        "Image (svg)": 50.64400005340576,
+        "TSConfig": 0,
+        "JSON": 0,
+        "YAML": 0
       },
       "projects": {
-        "localbanking": 417.23200011253357,
-        "buni.ms.coregateway": 583.0790002346039,
+        "localbanking": 725.4240002632141,
+        "buni.ms.coregateway": 1830.1560003757477,
         "clean": 0.9839999675750732,
         "ka": 49.21799993515015,
-        "scratchpad": 760.7939999103546
+        "scratchpad": 763.2479999065399,
+        "buni.ms.recharges": 64.16400003433228,
+        "facesearch_poc_api": 2175.8009996414185,
+        "src": 77.29999995231628,
+        "diag": 208.51399993896484
       },
-      "aiLines": 323,
+      "aiLines": 956,
       "humanLines": 0,
-      "inputTokens": 437531,
-      "outputTokens": 69098,
-      "aiSessions": 4
+      "inputTokens": 1331983,
+      "outputTokens": 247458,
+      "aiSessions": 7
     }
   },
   "fetchedThrough": "2026-12-29"
