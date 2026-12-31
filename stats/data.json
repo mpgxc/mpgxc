@@ -1198,21 +1198,22 @@
       "aiSessions": 93
     },
     "2026-12-31": {
-      "seconds": 208.51199984550476,
-      "aiSeconds": 208.51199984550476,
+      "seconds": 1140.34099984169,
+      "aiSeconds": 1140.34099984169,
       "languages": {
-        "Other": 208.51199984550476
+        "Other": 1140.34099984169
       },
       "projects": {
         "scratchpad": 25.548999786376953,
         "facesearch_poc_api": 124.74200010299683,
-        "claude-501": 58.22099995613098
+        "claude-501": 58.22099995613098,
+        "sdk-autbank": 931.8289999961853
       },
       "aiLines": 0,
       "humanLines": 0,
-      "inputTokens": 128363,
-      "outputTokens": 4090,
-      "aiSessions": 1
+      "inputTokens": 212125,
+      "outputTokens": 10282,
+      "aiSessions": 2
     }
   },
   "fetchedThrough": "2026-12-31"
