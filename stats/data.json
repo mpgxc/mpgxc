@@ -1220,6 +1220,28 @@
       "inputTokens": 1679967,
       "outputTokens": 151805,
       "aiSessions": 4
+    },
+    "2027-01-01": {
+      "seconds": 1266.135999917984,
+      "aiSeconds": 1266.135999917984,
+      "languages": {
+        "Other": 1266.135999917984
+      },
+      "projects": {
+        "tmp": 85.79900002479553,
+        "buni.ms.recharges": 449.99099922180176,
+        "mpgxc": 412.4990003108978,
+        "colima": 79.21399998664856,
+        "claude-501": 102.56000018119812,
+        "facesearch_poc_api": 77.6470000743866,
+        "cleanup": 25.503000020980835,
+        "images": 32.92300009727478
+      },
+      "aiLines": 0,
+      "humanLines": 0,
+      "inputTokens": 2351023,
+      "outputTokens": 19369,
+      "aiSessions": 39
     }
   },
   "fetchedThrough": "2027-01-01"
