@@ -1198,22 +1198,28 @@
       "aiSessions": 93
     },
     "2026-12-31": {
-      "seconds": 1140.34099984169,
-      "aiSeconds": 1140.34099984169,
+      "seconds": 1939.8669998645782,
+      "aiSeconds": 1863.5249998569489,
       "languages": {
-        "Other": 1140.34099984169
+        "Other": 1140.34099984169,
+        "TypeScript": 2.4830000400543213,
+        "HTML": 73.85899996757507,
+        "Text": 189.10500025749207,
+        "Markdown": 534.0789997577667
       },
       "projects": {
         "scratchpad": 25.548999786376953,
         "facesearch_poc_api": 124.74200010299683,
         "claude-501": 58.22099995613098,
-        "sdk-autbank": 931.8289999961853
+        "sdk-autbank": 931.8289999961853,
+        "buni.ms.recharges": 265.44700026512146,
+        "buni.ms.coregateway": 534.0789997577667
       },
-      "aiLines": 0,
+      "aiLines": 209,
       "humanLines": 0,
-      "inputTokens": 212125,
-      "outputTokens": 10282,
-      "aiSessions": 2
+      "inputTokens": 1679967,
+      "outputTokens": 151805,
+      "aiSessions": 4
     }
   },
   "fetchedThrough": "2026-12-31"
