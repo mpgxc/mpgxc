@@ -1222,10 +1222,16 @@
       "aiSessions": 4
     },
     "2027-01-01": {
-      "seconds": 1266.135999917984,
-      "aiSeconds": 1266.135999917984,
+      "seconds": 10795.357000112534,
+      "aiSeconds": 10795.357000112534,
       "languages": {
-        "Other": 1266.135999917984
+        "Other": 1266.135999917984,
+        "TypeScript": 6726.182000398636,
+        "Text": 132.8309998512268,
+        "JavaScript": 718.1159999370575,
+        "Markdown": 1397.2239997386932,
+        "CSS": 501.268000125885,
+        "YAML": 53.60000014305115
       },
       "projects": {
         "tmp": 85.79900002479553,
@@ -1233,16 +1239,47 @@
         "mpgxc": 412.4990003108978,
         "colima": 79.21399998664856,
         "claude-501": 102.56000018119812,
-        "facesearch_poc_api": 77.6470000743866,
+        "facesearch_poc_api": 9606.868000268936,
         "cleanup": 25.503000020980835,
         "images": 32.92300009727478
       },
-      "aiLines": 0,
+      "aiLines": 407,
       "humanLines": 0,
-      "inputTokens": 2351023,
-      "outputTokens": 19369,
-      "aiSessions": 39
+      "inputTokens": 4945832,
+      "outputTokens": 403077,
+      "aiSessions": 57
+    },
+    "2027-01-02": {
+      "seconds": 7937.260999917984,
+      "aiSeconds": 7937.260999917984,
+      "languages": {
+        "TypeScript": 5222.8230011463165,
+        "Markdown": 467.8720004558563,
+        "Text": 436.55399990081787,
+        "Other": 1292.1609988212585,
+        "JavaScript": 98.5609998703003,
+        "Python": 131.4289996623993,
+        "Bash": 0,
+        "YAML": 45.43399977684021,
+        "TSConfig": 113.52500009536743,
+        "Diff": 48.62299990653992,
+        "CSS": 72.61900019645691,
+        "JSON": 7.6600000858306885
+      },
+      "projects": {
+        "facesearch_poc_api": 5258.75199842453,
+        "s": 103.54100012779236,
+        "scratchpad": 276.2250006198883,
+        "mpgxc": 58.49899935722351,
+        "sb": 52.043999671936035,
+        "buni.ms.coregateway": 2188.2000017166138
+      },
+      "aiLines": 5260,
+      "humanLines": 0,
+      "inputTokens": 7347396,
+      "outputTokens": 918160,
+      "aiSessions": 40
     }
   },
-  "fetchedThrough": "2027-01-01"
+  "fetchedThrough": "2027-01-02"
 }
